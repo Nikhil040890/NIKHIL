@@ -1,0 +1,164 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Header */
+
+header{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+header p{
+    margin-top:8px;
+    font-size:18px;
+}
+
+/* Navigation */
+
+nav{
+    background:#00509e;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:18px 25px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#003366;
+}
+
+/* Hero Section */
+
+.hero{
+    height:500px;
+
+    /* Replace with your own image */
+    background-image:url("images/campus.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+}
+
+.hero h2{
+    background:rgba(0,0,0,0.5);
+    padding:15px 30px;
+    border-radius:8px;
+    font-size:45px;
+}
+
+.hero p{
+    margin-top:20px;
+    background:rgba(0,0,0,0.5);
+    padding:10px 20px;
+    border-radius:8px;
+    font-size:22px;
+}
+
+/* Sections */
+
+section{
+    width:90%;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+section h2{
+    color:#003366;
+    margin-bottom:20px;
+}
+
+/* Department List */
+
+ul{
+    margin-left:20px;
+}
+
+li{
+    padding:8px 0;
+}
+
+/* Notice Board */
+
+marquee{
+    color:#d40000;
+    font-weight:bold;
+}
+
+/* Footer */
+
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+}
+
+nav a{
+    text-align:center;
+    border-bottom:1px solid rgba(255,255,255,0.2);
+}
+
+.hero{
+    height:350px;
+}
+
+.hero h2{
+    font-size:30px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+header h1{
+    font-size:28px;
+}
+
+}
